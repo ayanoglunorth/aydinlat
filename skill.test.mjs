@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 
 const file = new URL('./skills/aydinlat/SKILL.md', import.meta.url);
 const text = readFileSync(file, 'utf8');
-const [, front, body] = /^---\n([\s\S]*?)\n---\n([\s\S]*)$/.exec(text) ?? [];
+const [, front, body] = /^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/.exec(text) ?? [];
 
 test('frontmatter has a matching name and a trigger-rich description', () => {
   assert.ok(front, 'frontmatter missing');

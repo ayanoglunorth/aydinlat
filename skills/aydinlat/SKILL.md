@@ -76,6 +76,10 @@ names, plugin names, paths or versions in this file.
 - A named skill owns its method; do not substitute a general summary of it.
 - Existing repository rules, brand and design system beat any new style.
   Never mix conflicting aesthetics; choose one.
+- UI work: if an installed skill describes itself as owning interface design
+  and loading design specialists, it is the Owner and also picks the
+  Direction. Open it and stop filling Direction yourself. If it prints its own
+  receipt line, send that instead of a second selection line.
 - Files: pick the skill whose description names that exact format. Do not
   substitute a similar format.
 - Code: unknown failure goes to diagnosis; small fix to a focused patch;
